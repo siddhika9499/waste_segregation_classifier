@@ -1,0 +1,2 @@
+# waste_segregation_classifier
+waste_segregation_classifier 
